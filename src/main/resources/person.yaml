@@ -1,0 +1,70 @@
+persons:
+  - name: "Ivan Petrov"
+    address:
+      country: "Russia"
+      city: "Moscow"
+      street: "Tverskaya Street"
+      zip: "101000"
+
+  - name: "Anna Ivanova"
+    address:
+      country: "Russia"
+      city: "Saint Petersburg"
+      street: "Nevsky Prospect"
+      zip: "190000"
+
+  - name: "Sergey Smirnov"
+    address:
+      country: "Russia"
+      city: "Kazan"
+      street: "Baumana Street"
+      zip: "420000"
+
+  - name: "Elena Kuznetsova"
+    address:
+      country: "Russia"
+      city: "Novosibirsk"
+      street: "Krasny Prospect"
+      zip: "630000"
+
+  - name: "Dmitry Volkov"
+    address:
+      country: "Russia"
+      city: "Yekaterinburg"
+      street: "Lenina Avenue"
+      zip: "620000"
+
+  - name: "Olga Sokolova"
+    address:
+      country: "Russia"
+      city: "Sochi"
+      street: "Kurortny Avenue"
+      zip: "354000"
+
+  - name: "Andrey Popov"
+    address:
+      country: "Russia"
+      city: "Nizhny Novgorod"
+      street: "Bolshaya Pokrovskaya"
+      zip: "603000"
+
+  - name: "Natalia Lebedeva"
+    address:
+      country: "Russia"
+      city: "Samara"
+      street: "Kuibysheva Street"
+      zip: "443000"
+
+  - name: "Viktor Morozov"
+    address:
+      country: "Russia"
+      city: "Vladivostok"
+      street: "Svetlanskaya Street"
+      zip: "690000"
+
+  - name: "Tatiana Orlova"
+    address:
+      country: "Russia"
+      city: "Krasnodar"
+      street: "Krasnaya Street"
+      zip: "350000"
